@@ -34,7 +34,15 @@
 	color: #000;
 	background-image: url(3300/3204.jpg);
 	height: 225px;
-	width: 390px;
+	width: 590px;
+	padding-left: 10px;
+	padding-top: 285px;
+}
+#a3204BOX {
+	color: #000;
+	background-image: url(3300/3204BOX.jpg);
+	height: 225px;
+	width: 590px;
 	padding-left: 10px;
 	padding-top: 285px;
 }
@@ -507,6 +515,14 @@
 #a3266 {
 	color: #000;
 	background-image: url(3300/3266.jpg);
+	height: 225px;
+	width: 390px;
+	padding-left: 10px;
+	padding-top: 285px;
+}
+#a3266DX {
+	color: #000;
+	background-image: url(3300/3266DX.jpg);
 	height: 225px;
 	width: 390px;
 	padding-left: 10px;
